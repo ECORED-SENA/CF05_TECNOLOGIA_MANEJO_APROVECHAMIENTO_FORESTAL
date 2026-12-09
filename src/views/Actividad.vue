@@ -19,71 +19,77 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Cuestionario sobre agroecología, suelos, fuentes hídricas y seguridad en campo',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
-      barajarPreguntas: false,
+        '<b>Objetivo:</b> evaluar los conocimientos adquiridos sobre los principios agroecológicos, las características y propiedades del suelo, la valoración de las fuentes hídricas y las medidas de seguridad y salud en el trabajo, mediante un cuestionario de selección múltiple.',
+      barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál práctica corresponde al principio agroecológico de reciclaje de nutrientes?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Incrementar los fertilizantes externos en cada ciclo agrícola.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Retirar los residuos orgánicos para dejar despejado el suelo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Reincorporar los residuos orgánicos como abono para el suelo.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Reemplazar la rotación de cultivos por siembras uniformes.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 2,
-          texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
+          texto: '¿Qué caracteriza el diálogo de saberes en la agroecología?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Articular conocimientos científicos con saberes tradicionales.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Priorizar los criterios técnicos sin consultar a la comunidad.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Aplicar prácticas externas sin atender las condiciones locales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Sustituir los conocimientos campesinos por protocolos únicos.',
               esCorrecta: false,
             },
           ],
@@ -92,29 +98,33 @@ export default {
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
+          texto:
+            '¿Cuál ejemplo corresponde a la biodiversidad asociada o silvestre de un predio?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Árboles frutales incorporados para la producción comercial.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Animales de granja seleccionados para el manejo productivo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Pastos sembrados para alimentar el ganado de la unidad.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Polinizadores silvestres que llegan naturalmente al predio.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -123,28 +133,29 @@ export default {
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué condición corresponde al macroentorno de una Unidad Productiva Agroecológica?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'La actividad de las lombrices en el suelo del predio.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'El acceso a mercados y las políticas públicas del entorno.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La distribución del ganado dentro de la finca familiar.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La asociación de cultivos establecida en cada parcela.',
               esCorrecta: false,
             },
           ],
@@ -153,29 +164,32 @@ export default {
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué procedimiento permite valorar periódicamente la sustentabilidad de una UPA?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Comparar solamente el costo de los insumos adquiridos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Registrar únicamente los ingresos obtenidos por las ventas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Medir exclusivamente la cosecha de un cultivo principal.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Aplicar indicadores MESMIS para valorar la sustentabilidad.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -183,29 +197,32 @@ export default {
         },
         {
           id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
+          texto: '¿Qué función cumple el aire como componente del suelo?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Aportar directamente los nutrientes orgánicos a las raíces.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Aumentar la proporción de arcilla en el perfil del terreno.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Permitir la respiración de raíces y organismos del suelo.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Sustituir la humedad necesaria para la vida de las plantas.',
               esCorrecta: false,
             },
           ],
@@ -215,28 +232,32 @@ export default {
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Qué práctica tradicional aporta indicios sobre la actividad biológica del suelo?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'Registrar la pendiente del terreno mediante una nivelación.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Enterrar fibras naturales y valorar su descomposición posterior.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Determinar la salinidad del suelo con una sonda electrónica.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Calcular el volumen de agua que circula por una quebrada.',
               esCorrecta: false,
             },
           ],
@@ -245,29 +266,31 @@ export default {
         },
         {
           id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
+          texto: '¿Qué característica identifica al horizonte E del suelo?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'El lavado de arcillas y óxidos que suele aclarar la capa.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'La presencia de roca consolidada sin alteración significativa.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'La concentración de materia orgánica en la capa superficial.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La acumulación de minerales en una capa de color oscuro.',
               esCorrecta: false,
             },
           ],
@@ -277,28 +300,32 @@ export default {
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué tipo de suelo está asociado con materiales originados por actividad volcánica?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Andisol, formado a partir de materiales de origen volcánico.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Aridisol, relacionado con ambientes de muy baja precipitación.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Entisol, reconocido por horizontes con escaso desarrollo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Histosol, asociado con acumulaciones de materia orgánica.',
               esCorrecta: false,
             },
           ],
@@ -308,29 +335,32 @@ export default {
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué práctica favorece la conservación y el cuidado del suelo?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Mantener el suelo desnudo entre los ciclos productivos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Eliminar la vegetación que protege las laderas del predio.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Concentrar el tránsito de maquinaria sobre áreas húmedas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Conservar la cobertura vegetal y prevenir la contaminación.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -339,28 +369,28 @@ export default {
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
+            '¿Cuál de las siguientes corresponde a una fuente hídrica lótica?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Las lagunas y los embalses con corriente reducida.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Los acuíferos que circulan por poros de las rocas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'Los ríos y las quebradas con movimiento continuo.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La lluvia y la niebla presentes en la atmósfera.',
               esCorrecta: false,
             },
           ],
@@ -370,28 +400,28 @@ export default {
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué indicador se utiliza en una valoración biológica de la calidad hídrica?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'El nivel del agua registrado con limnímetros de campo.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'La comunidad de macroinvertebrados acuáticos del lugar.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La velocidad del agua registrada con molinetes de campo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La temperatura del agua medida con sondas digitales.',
               esCorrecta: false,
             },
           ],
@@ -400,29 +430,28 @@ export default {
         },
         {
           id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+          texto: '¿Para qué se construyen las amunas o zanjas de recarga?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'Para almacenar agua superficial en depósitos excavados.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'Para infiltrar agua de lluvia captada en zonas altas.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Para medir el caudal con estructuras de geometría fija.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Para recoger descargas mediante recipientes graduados.',
               esCorrecta: false,
             },
           ],
@@ -431,29 +460,31 @@ export default {
         },
         {
           id: 14,
-          texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
-          imagen: '@/assets/actividad/imagen4.png',
+          texto: '¿Cómo se calcula el caudal mediante el método volumétrico?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Dividiendo el volumen recogido entre el tiempo de llenado.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Multiplicando la altura del agua por la longitud del cauce.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Dividiendo la velocidad superficial entre el área del cauce.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Multiplicando la profundidad por el nivel de oxígeno.',
               esCorrecta: false,
             },
           ],
@@ -463,28 +494,195 @@ export default {
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Cómo debe almacenarse el electrodo de pH según el procedimiento descrito?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Guardarlo completamente seco dentro de una funda limpia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Dejarlo sumergido en agua corriente durante el almacenaje.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Envolverlo en un paño seco después de cada medición.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Mantenerlo en solución de almacenamiento de KCl 3 M.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Cuándo deben identificarse los peligros asociados con una labor de campo?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Únicamente después de finalizar cada labor programada.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Solo cuando se presenta un accidente durante el trabajo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Antes de iniciar las actividades y de forma continua.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Una vez concluida toda la jornada de trabajo de campo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Cuál es una medida ergonómica adecuada para levantar una carga?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Extender los brazos mientras se levanta una carga.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Flexionar la espalda y sostener la carga lejos del cuerpo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Girar el tronco mientras se eleva una carga pesada.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Doblar las rodillas y mantener la carga cerca del cuerpo.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué medida contribuye a prevenir riesgos por microorganismos durante el trabajo de campo?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Utilizar únicamente gafas de seguridad frente a bacterias.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Emplear guantes impermeables y lavarse bien las manos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Caminar por terrenos húmedos sin protección para los pies.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Evitar la higiene de manos al terminar las tareas de campo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Quién debe suministrar los elementos de protección individual utilizados en campo?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'El empleador, gratuitamente y con mantenimiento periódico.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'La comunidad, únicamente cuando se realiza una campaña.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'El trabajador, mediante la compra de sus propios equipos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'El proveedor, sin responsabilidad de reposición posterior.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué práctica forma parte de los protocolos de bioseguridad en campo?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Guardar las herramientas sin limpiarlas después de usarlas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Continuar el trabajo con heridas abiertas sin protegerlas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Limpiar herramientas y botas para frenar la propagación de patógenos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Omitir el lavado de manos cuando no haya agua corriente.',
               esCorrecta: false,
             },
           ],

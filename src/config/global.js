@@ -179,14 +179,121 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Aforo',
+      significado:
+        'procedimiento técnico utilizado para medir el caudal de agua que pasa por una sección en un tiempo determinado.',
+    },
+    {
+      termino: 'Agroecología',
+      significado:
+        'disciplina científica, práctica agrícola y movimiento social que aplica principios ecológicos al diseño y manejo de sistemas agroalimentarios sostenibles.',
+    },
+    {
+      termino: 'Biodiversidad predial',
+      significado:
+        'variedad de especies animales, vegetales y microorganismos, tanto planificadas como asociadas, que coexisten en un predio o finca.',
+    },
+    {
+      termino: 'Bioindicadores',
+      significado:
+        'organismos vivos, como plantas, insectos y macroinvertebrados, cuya presencia, abundancia o comportamiento aportan información sobre las condiciones de un ecosistema o del suelo.',
+    },
+    {
+      termino: 'Diálogo de saberes',
+      significado:
+        'proceso horizontal y participativo que integra conocimientos científicos con saberes locales y tradicionales.',
+    },
+    {
+      termino: 'Edafología',
+      significado:
+        'disciplina que estudia la composición, las propiedades, la dinámica y la conservación de los suelos, así como su relación con los seres vivos.',
+    },
+    {
+      termino: 'Elementos de protección individual (EPI)',
+      significado:
+        'equipos o dispositivos destinados a proteger al trabajador frente a los riesgos que persisten durante las actividades de campo.',
+    },
+    {
+      termino: 'Erosión',
+      significado:
+        'proceso de desgaste y transporte de materiales del suelo y las rocas por acción de agentes naturales, como el agua, el viento y el hielo.',
+    },
+    {
+      termino: 'Fuentes lénticas',
+      significado:
+        'cuerpos de agua de movimiento lento o reducido, como lagos, lagunas, embalses y humedales.',
+    },
+    {
+      termino: 'Fuentes lóticas',
+      significado:
+        'cuerpos de agua que presentan movimiento continuo, como ríos, quebradas y arroyos.',
+    },
+    {
+      termino: 'Horizontes del suelo',
+      significado:
+        'capas diferenciadas del perfil del suelo, identificadas mediante designaciones como A, E, B y C, según sus características y procesos de formación.',
+    },
+    {
+      termino: 'Materia orgánica',
+      significado:
+        'componente del suelo procedente de restos vegetales y animales en distintos estados de descomposición, que aporta nutrientes y favorece su estructura.',
+    },
+    {
+      termino: 'Perfil del suelo',
+      significado:
+        'sección vertical del terreno que permite identificar las diferentes capas u horizontes del suelo, desde la superficie hacia los materiales subyacentes.',
+    },
+    {
+      termino: 'Soberanía alimentaria',
+      significado:
+        'derecho de los pueblos a definir sus propias políticas agrícolas y alimentarias, priorizando la producción local y sostenible.',
+    },
+    {
+      termino: 'Unidad Productiva Agroecológica (UPA)',
+      significado:
+        'sistema de producción agrícola, pecuario o mixto, gestionado como una unidad económica y socioambiental bajo principios ecológicos.',
     },
   ],
   referencias: [
     {
-      referencia: '',
-      link: '',
+      referencia:
+        'Baptiste, B. (2026, 23 de abril). Predial ecológico. La República.',
+      link: 'https://www.larepublica.co/analisis/brigitte-baptiste-506149/predial-ecologico-4377190',
+    },
+    {
+      referencia:
+        'Bordino, J. (2025, 17 de diciembre). Relieve oceánico: qué es, características y estructura. EcologíaVerde.',
+      link: 'https://ecologiaverde.elperiodico.com/relieve-oceanico-que-es-caracteristicas-y-estructura-6186.html',
+    },
+    {
+      referencia:
+        'Eraso Cruz, S. A. (2023). La importancia de los aportes de las unidades productivas agroecológicas en el desarrollo territorial y ambiental de Guadalajara de Buga [Trabajo de investigación e innovación, Corporación Universitaria Minuto de Dios]. Repositorio Institucional UNIMINUTO.',
+      link: 'https://repository.uniminuto.edu/items/c8cc56a4-3f77-4960-ba11-16de9f3d04a3',
+    },
+    {
+      referencia:
+        'International Organization for Standardization. (2018). ISO 45001:2018. Sistemas de gestión de la seguridad y salud en el trabajo: requisitos con orientación para su uso.',
+      link: 'https://www.iso.org/es/norma/45001',
+    },
+    {
+      referencia:
+        'La Vía Campesina. (2021, 14 de octubre). La Vía Campesina: soberanía alimentaria, una propuesta por el futuro del planeta. CLOC-Vía Campesina.',
+      link: 'https://cloc-viacampesina.net/la-via-campesina-soberania-alimentaria-una-propuesta-por-el-planeta',
+    },
+    {
+      referencia:
+        'Ministerio del Trabajo. (2019, 13 de febrero). Resolución 0312 de 2019, por la cual se definen los estándares mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST).',
+      link: 'https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=82666',
+    },
+    {
+      referencia:
+        'Parisi, V., Menta, C., Gardi, C., Jacomini, C., & Mozzanica, E. (2005). Microarthropod communities as a tool to assess soil quality and biodiversity: A new approach in Italy. Agriculture, Ecosystems & Environment, 105(1–2), 323–333.',
+      link: 'https://doi.org/10.1016/j.agee.2004.02.002',
+    },
+    {
+      referencia:
+        'Sposob, G. (2024, 24 de octubre). Relieve. Enciclopedia Humanidades.',
+      link: 'https://humanidades.com/relieve/',
     },
   ],
   creditos: [
@@ -195,13 +302,9 @@ export default {
       autores: [
         {
           nombre: 'Claudia Johanna Gómez Pérez',
-          cargo: 'Líder del Ecosistema',
+          cargo:
+            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Olga Constanza Bermúdez',
-          cargo: 'Responsable de línea de producción Huila',
-          centro: 'Dirección General',
         },
       ],
     },
@@ -209,9 +312,16 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: '',
-          cargo: '',
-          centro: 'Centro XYZ - Regional XYZ',
+          nombre: 'Joinner Enrique Osorio Martínez',
+          cargo: 'Experto temático',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Paola Alexandra Moya',
+          cargo: 'Evaluadora instruccional',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
       ],
     },
@@ -219,20 +329,50 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: '',
+          nombre: 'Jorge David Barbosa Losada',
           cargo: 'Diseñador de contenidos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Cielo Damaris Angulo Rodríguez',
           cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
-          cargo: '',
+          nombre: 'Alejandro Delgado Acosta',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Cristhian Giovanni Gordillo Segura',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Juan Pablo Rojas Polania',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locución',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramos',
+          cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -242,13 +382,25 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
+          nombre: 'Ricardo Oliveros Zambrano ',
           cargo: 'Validador de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Aixa Natalia Sendoya Fernández',
+          cargo: 'Validador de recursos educativos digitales',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Daniel Ricardo Mutis Gómez',
+          cargo: 'Evaluador para contenidos inclusivos y accesibles',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Anyerson Wilfredo Pizo Ossa',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
