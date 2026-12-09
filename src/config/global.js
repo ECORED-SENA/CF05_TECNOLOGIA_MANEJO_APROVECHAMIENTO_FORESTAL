@@ -1,17 +1,22 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Edafología integral: propiedades físicas, biológicas y químicas del suelo',
+    Description:
+      'El diagnóstico del suelo en unidades productivas agroecológicas integra saberes ancestrales y principios de agroecología para reconocer sus propiedades físicas, químicas y biológicas. Mediante indicadores como textura, color, olor, materia orgánica, organismos del suelo y retención de agua, permite valorar sus condiciones de fertilidad y orientar prácticas de manejo sostenible.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
       {
         clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.png',
       },
       {
         clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.png',
+      },
+      {
+        clases: ['banner-principal-decorativo-3', 'd-none', 'd-lg-block'],
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-3.png',
       },
     ],
   },
@@ -31,27 +36,105 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Agroecología',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Principios, tipologías y variables de análisis agroecológico',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Diálogo de saberes y prácticas ancestrales',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Agroecosistemas',
+            hash: 't_1_3',
+          },
+          {
+            numero: '1.4',
+            titulo: 'Unidad Productiva Agroecológica (UPA)',
+            hash: 't_1_4',
           },
         ],
       },
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Edafología general y física',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '2.1',
+            titulo: 'Suelo: componentes, propiedades y funciones',
+            hash: 't_2_1',
+          },
+          {
+            numero: '2.2',
+            titulo: 'Perfil del suelo, horizontes y relieve',
+            hash: 't_2_2',
+          },
+          {
+            numero: '2.3',
+            titulo: 'Tipos de suelos',
+            hash: 't_2_3',
+          },
+          {
+            numero: '2.4',
+            titulo: 'Erosión y conservación del suelo',
+            hash: 't_2_4',
+          },
+        ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Fuentes hídricas',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '3.1',
+            titulo: 'Tipos y características de fuentes hídricas',
+            hash: 't_3_1',
+          },
+          {
+            numero: '3.2',
+            titulo: 'Técnicas ancestrales de valoración y manejo hídrico',
+            hash: 't_3_2',
+          },
+          {
+            numero: '3.3',
+            titulo: 'Herramientas de medición',
+            hash: 't_3_3',
+          },
+        ],
+      },
+      {
+        nombreRuta: 'tema4',
+        numero: '4',
+        titulo: 'Normativa de seguridad y salud en el trabajo',
+        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Gestión de riesgos laborales en campo',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Elementos de Protección Individual (EPI)',
+            hash: 't_4_2',
+          },
+          {
+            numero: '4.3',
+            titulo: 'Métodos de protección y protocolos de bioseguridad',
+            hash: 't_4_3',
+          },
+        ],
       },
     ],
     subMenu: [
