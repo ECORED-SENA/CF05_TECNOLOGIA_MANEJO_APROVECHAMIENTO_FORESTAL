@@ -42,7 +42,7 @@
             .row(titulo="Jerarquía de controles").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Las medidas preventivas se organizan en eliminación del peligro, sustitución, controles de ingeniería, controles administrativos y elementos de protección individual (EPI), según el nivel de riesgo.
             .row(titulo="Capacitación y responsabilidades").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Los trabajadores deben recibir capacitación sobre los riesgos y las medidas preventivas. El empleador debe suministrar gratuitamente los EPI y garantizar su mantenimiento y reposición
+              p.mb-3 Los trabajadores deben recibir capacitación sobre los riesgos y las medidas preventivas. El empleador debe suministrar gratuitamente los EPI y garantizar su mantenimiento y reposición.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Ergonomía y manipulación manual de cargas

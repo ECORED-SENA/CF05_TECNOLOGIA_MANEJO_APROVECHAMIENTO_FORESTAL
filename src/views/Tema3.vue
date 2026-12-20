@@ -82,7 +82,7 @@
             .row(titulo="Valoración fisicoquímica").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Comprende mediciones en campo de pH, conductividad eléctrica, temperatura, oxígeno disuelto y turbiedad, mediante sondas multiparamétricas. Se complementa con análisis de laboratorio de demanda bioquímica de oxígeno (DBO₅), demanda química de oxígeno (DQO), sólidos suspendidos totales (SST), metales pesados y coliformes.
             .row(titulo="Valoración biológica e hidrobiológica").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Evalúa el estado ecológico de los cuerpos de agua mediante bioindicadores, como macroinvertebrados acuáticos, microalgas y fitoplancton. Incluye índices como BMWP (Biological Monitoring Working Party) y ABI (Andean Biotic Index), utilizados en la valoración de comunidades acuáticas.
+              p.mb-3 Evalúa el estado ecológico de los cuerpos de agua mediante bioindicadores, como macroinvertebrados acuáticos, microalgas y fitoplancton. Incluye índices como BMWP (<i>Biological Monitoring Working Party</i>) y ABI (<i>Andean Biotic Index</i>), utilizados en la valoración de comunidades acuáticas.
             .row(titulo="Valoración hidrométrica").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Consiste en medir periódicamente los niveles y velocidades del agua mediante instrumentos como limnímetros y limnígrafos. Los registros permiten establecer curvas de calibración que relacionan el nivel del agua con el caudal correspondiente.
             .row(titulo="Índices de calidad del agua (ICA)").ajuste-cajaAcordion.ajuste-vineta
@@ -248,7 +248,7 @@
                     h5.mb-0.text-center Q=∑ q_i
               p.mb-3 Donde A_i corresponde al área de cada sección y v_i, a su velocidad media.
             .row(titulo="Método con vertederos y canaletas").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Se emplea en canales abiertos y estaciones hidrométricas fijas. Consiste en instalar estructuras de geometría conocida, como vertederos triangulares, rectangulares o canaletas Parshall.
+              p.mb-3 Se emplea en canales abiertos y estaciones hidrométricas fijas. Consiste en instalar estructuras de geometría conocida, como vertederos triangulares, rectangulares o canaletas <i>Parshall</i>.
       .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5.mb-5(data-aos="zoom-in")
         .bloque-texto-g__img(
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t3/img18.png')})` }")
